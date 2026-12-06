@@ -1,10 +1,10 @@
 {
-  "serverName": "OBSIDIAN EMPIRE SMP",
-  "serverIp": "obsidianempire243.mcsh.gg",
+  "serverName": "Drift Development",
+  "serverIp": "play.example.com",
   "bedrockPort": 19132,
-  "bedrockPlayersCanJoin": true, 
-  "discordLink": "https://discord.gg/PSHXt4MGUD",
-  "logoPath": "Screenshot_20261205-111417.png",
-  "defaultColour": "red",
+  "bedrockPlayersCanJoin": true,
+  "discordLink": "https://discord.gg/S763GafZPR",
+  "logoPath": "",
+  "defaultColour": "blue",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
